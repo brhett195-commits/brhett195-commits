@@ -1,5 +1,11 @@
 # Rhett Brewer
 
+<p>
+  <img src="https://github.com/brhett195-commits/hexapod-ik-controller/raw/main/media/hexapod-patio.gif" height="220" alt="My hexapod walking">
+  <img src="https://github.com/brhett195-commits/robot-dog-controller/raw/main/media/dog-walk.gif" height="220" alt="My robot dog walking">
+  <img src="https://github.com/brhett195-commits/robot-dog-controller/raw/main/media/dog-getup.gif" height="220" alt="My robot dog getting back up">
+</p>
+
 I'm 16 and I build robots from start to finish: CAD, printing, wiring, code, and training them with
 reinforcement learning. Student at Alpha School in Austin, Texas. Portfolio: [rhettbrewer.dev](https://rhettbrewer.dev)
 
