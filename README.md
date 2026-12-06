@@ -20,7 +20,7 @@ reinforcement learning. Student at Alpha School in Austin, Texas. Portfolio: [rh
 - **Shoulder joint**: [shoulder-joint-firmware](https://github.com/brhett195-commits/shoulder-joint-firmware).
   Cable-driven, returns to the same spot within ±0.22 mm. ESP32, AS5600 encoder, closed-loop control.
 
-I train all of these in my own MuJoCo-based simulator, which I'm keeping private for now.
+I train all of these in my own MuJoCo-based simulator. The code is private, but you can see what it does in [rl-robot-sim](https://github.com/brhett195-commits/rl-robot-sim).
 
 The portfolio site's source is in [portfolio](https://github.com/brhett195-commits/portfolio).
 
