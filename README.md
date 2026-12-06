@@ -11,11 +11,9 @@ reinforcement learning. Student at Alpha School in Austin, Texas. Portfolio: [rh
 
 ## Robots
 
-- **Hexapod**: 18 servos, an Android phone for a brain, self-balancing with the phone's gyro, under $500.
-  - [hexapod-rl-controller](https://github.com/brhett195-commits/hexapod-rl-controller): the phone runs a walking
-    policy I trained in simulation (ONNX, Pololu Maestro over USB, driven from a browser).
-  - [hexapod-ik-controller](https://github.com/brhett195-commits/hexapod-ik-controller): the earlier version with
-    hand-written inverse kinematics, five gaits and a calibration panel for mixed servos.
+- **Hexapod**: [hexapod-ik-controller](https://github.com/brhett195-commits/hexapod-ik-controller). 18 servos, an
+  Android phone for a brain, self-balancing with the phone's gyro, under $500. Hand-written inverse kinematics,
+  walking gaits and a calibration panel for mixed servos.
 - **Robot dog**: [robot-dog-controller](https://github.com/brhett195-commits/robot-dog-controller). 12 ST3215 bus
   servos, policies trained to walk, run and get back up after a fall, each one checked against a simulator
   recording on the phone before it can move the legs.
